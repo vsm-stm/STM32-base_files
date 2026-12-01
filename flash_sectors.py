@@ -60,7 +60,9 @@ FAMILIES: dict[str, tuple[list[tuple[int, int]], object]] = {
 }
 
 F7_SMALL_MODELS = {"stm32f722xx", "stm32f723xx", "stm32f730xx", "stm32f732xx", "stm32f733xx"}
-G4_WIDE_MODELS = {"stm32g471xx", "stm32g473xx", "stm32g474xx", "stm32g483xx", "stm32g484xx"}
+G4_WIDE_MODELS = {
+    "stm32g411xc", "stm32g414xx", "stm32g471xx", "stm32g473xx", "stm32g474xx", "stm32g483xx", "stm32g484xx",
+}
 F4_BANKED_MODELS = {f"stm32f{part}xx" for part in (427, 429, 437, 439, 469, 479)}
 F7_BANKED_MODELS = {f"stm32f{part}xx" for part in (765, 767, 769, 777, 779)}
 L0_BANKED_MODELS = {f"stm32l{part:03d}xx" for part in (71, 72, 73, 81, 82, 83)}

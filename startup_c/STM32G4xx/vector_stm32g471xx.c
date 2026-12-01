@@ -63,7 +63,6 @@ void TIM8_TRG_COM_IRQHandler(void)						__attribute__ ((weak, alias("Default_Han
 void TIM8_CC_IRQHandler(void)						__attribute__ ((weak, alias("Default_Handler")));
 void ADC3_IRQHandler(void)						__attribute__ ((weak, alias("Default_Handler")));
 void LPTIM1_IRQHandler(void)						__attribute__ ((weak, alias("Default_Handler")));
-void TIM5_IRQHandler(void)						__attribute__ ((weak, alias("Default_Handler")));
 void SPI3_IRQHandler(void)						__attribute__ ((weak, alias("Default_Handler")));
 void UART4_IRQHandler(void)						__attribute__ ((weak, alias("Default_Handler")));
 void UART5_IRQHandler(void)						__attribute__ ((weak, alias("Default_Handler")));
@@ -164,7 +163,7 @@ uint32_t vector_table[] = {
 	(uint32_t) ADC3_IRQHandler,
 	(uint32_t) 0,
 	(uint32_t) LPTIM1_IRQHandler,
-	(uint32_t) TIM5_IRQHandler,
+	(uint32_t) 0,
 	(uint32_t) SPI3_IRQHandler,
 	(uint32_t) UART4_IRQHandler,
 	(uint32_t) UART5_IRQHandler,
