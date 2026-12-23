@@ -14,6 +14,11 @@ set(main_cpu_PARAMS
   -mthumb
 )
 
+# Only L052, L053, L062 and L063 have model-specific SVD files.
+if(NOT STM32_MODEL_UC MATCHES "^STM32L0[56][23]$")
+  string(REGEX REPLACE "^STM32L0[0-9]" "STM32L0x" STM32_SVD_NAME "${STM32_MODEL_UC}")
+endif()
+
 set(STM32L0_MAP
 
   # ----------------------------------------------------------
